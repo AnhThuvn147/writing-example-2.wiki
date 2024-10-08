@@ -17,3 +17,6 @@ How to create a table
 ### Heading3
 
 Welcome to the writing-example-2 wiki!
+
+Contact me via mail
+#### [anhthuvn119@gmail.com](mailto:anhthuvn119@gmail.com)
